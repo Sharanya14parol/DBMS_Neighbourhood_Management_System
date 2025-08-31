@@ -1,4 +1,3 @@
-//authController.js
 const express = require("express");
 const bcrypt = require("bcryptjs");
 const db = require("../config/db"); // Assuming your DB configuration is in config/db.js
@@ -39,11 +38,12 @@ router.post("/register-resident", (req, res) => {
   });
 });
 // Login route
+// Login route - FIXED VERSION
 router.post("/login", (req, res) => {
   const { email, password } = req.body;
 
   // Check if the user exists
-  const sql =` SELECT * FROM Resident WHERE email = ?`; // Assuming the table name is 'Resident'
+  const sql = `SELECT * FROM Resident WHERE email = ?`;
   db.query(sql, [email], async (err, results) => {
     if (err) {
       console.error("Error querying database:", err.message);
@@ -62,9 +62,9 @@ router.post("/login", (req, res) => {
       return res.status(401).send("Invalid credentials.");
     }
 
-    // Generate JWT token with user id and role (0 for Resident, 1 for Admin)
+    // FIX: Use user.resident_id instead of user.id
     const token = jwt.sign(
-      { id: user.id, role: user.role }, // role will now be a numeric value: 0 (Resident) or 1 (Admin)
+      { id: user.resident_id, role: user.role }, // Changed user.id to user.resident_id
       process.env.JWT_SECRET,
       { expiresIn: "1h" }
     );

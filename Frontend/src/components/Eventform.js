@@ -242,7 +242,7 @@ const EventForm = () => {
                   View Amenities
                 </a>
               </li>
-              <li className="nav-item">
+              {/* <li className="nav-item">
                 <a className="nav-link" href="/candidate-registration">
                   Add Candidate
                 </a>
@@ -256,7 +256,7 @@ const EventForm = () => {
                 <a className="nav-link" href="#">
                  Result
                 </a>
-              </li>
+              </li> */}
             </ul>
           </div>
         </div>
@@ -309,6 +309,11 @@ const EventForm = () => {
           {errorMessage && <div className="error-message">{errorMessage}</div>}
           <button type="submit">Add Event</button>
         </form>
+        {successMessage && (
+            <div className="success-popup">
+              {successMessage}
+            </div>
+          )}
       </div>
     </div>
     </>

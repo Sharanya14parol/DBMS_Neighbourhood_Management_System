@@ -23,7 +23,7 @@ const Login = () => {
       const data = await response.json();
 
       if (response.ok) {
-        // Store token in localStorage
+        
        
         localStorage.setItem('token', data.token);
         localStorage.removeItem('hasVoted');

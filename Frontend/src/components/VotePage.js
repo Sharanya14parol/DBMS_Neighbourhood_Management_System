@@ -1,4 +1,3 @@
-//VotePage.js
 import React, { useState, useEffect } from 'react';
 import axios from 'axios';
 import { jwtDecode } from 'jwt-decode';
@@ -44,7 +43,7 @@ function VotePage() {
       const response = await axios.post(
         'http://localhost:5000/api/election/vote',
         { candidate_id },
-        { headers: { Authorization: `Bearer ${token}` } }
+        { headers: { Authorization: `Bearer ${token}`} }
       );
 
       setSuccessMessage(response.data.message);
@@ -117,6 +116,11 @@ function VotePage() {
               <li className="nav-item">
                 <a className="nav-link" href="/vote-page">
                   Vote
+                </a>
+              </li>
+              <li className="nav-item">
+                <a className="nav-link" href="winner-page">
+                  Result 
                 </a>
               </li>
             </ul>

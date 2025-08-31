@@ -56,7 +56,7 @@ function ResidentHomePage() {
                   Amenities
                 </a>
               </li>
-              <li className="nav-item">
+               <li className="nav-item">
                 <a className="nav-link" href="vote-page">
                   Vote
                 </a>
@@ -75,8 +75,8 @@ function ResidentHomePage() {
       <main className="content">
         <div className="welcome-section">
           <img
-            src="https://www.worldwidelux.com/2.0/wp-content/uploads/2021/04/7.paris-2016-suite-royale-mandarin-01.jpg" height="700px" width="900px"
-
+            src="/skyline.jpeg"
+            style={{ width: "100%", height: "auto" }}
             alt="Skyline Heights"
           />
           <div className="text-content">

@@ -47,9 +47,8 @@ function App() {
           <Route path="/candidate-registration" element={<CandidateRegistration />} />
           <Route path="/contact-messages" element={<ContactMessages />} />
           <Route path="/add-amenity" element={<Amenity />} />
-          <Route path="/staff-display" element={<StaffList />} />
+ <Route path="/display-amenities" element={<DisplayAmenities />} />          <Route path="/staff-display" element={<StaffList />} />
           <Route path="/vote-page" element={<VotePage />} />
-          <Route path="/display-amenities" element={<DisplayAmenities />} />
           <Route path="/winner-page" element={<WinnerPage />} />
         </Routes>
 

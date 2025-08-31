@@ -173,7 +173,7 @@ const ContactMessages = () => {
                   View Amenities
                 </a>
               </li>
-              <li className="nav-item">
+              {/* <li className="nav-item">
                 <a className="nav-link" href="/candidate-registration">
                   Add Candidate
                 </a>
@@ -187,7 +187,7 @@ const ContactMessages = () => {
                 <a className="nav-link" href="/winner-page">
                  Result
                 </a>
-              </li>
+              </li> */}
             </ul>
           </div>
         </div>

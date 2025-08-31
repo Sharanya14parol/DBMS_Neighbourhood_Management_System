@@ -34,7 +34,7 @@ const ResidentRegistration = () => {
 
     try {
       const response = await axios.post(
-        "http://localhost:5000/api/register-resident",
+        "http://localhost:5000/api/auth/register-resident",
         formData
       );
 

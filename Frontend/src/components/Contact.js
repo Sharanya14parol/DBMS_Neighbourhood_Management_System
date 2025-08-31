@@ -102,16 +102,16 @@ const Contact = () => {
                   Amenities
                 </a>
               </li>
-              <li className="nav-item">
+              {/* <li className="nav-item">
                 <a className="nav-link" href="vote-page">
                   Vote
                 </a>
-              </li>
-              <li className="nav-item">
+              </li> */}
+              {/* <li className="nav-item">
                 <a className="nav-link" href="winner-page">
                   Result 
                 </a>
-              </li>
+              </li> */}
             </ul>
           </div>
         </div>

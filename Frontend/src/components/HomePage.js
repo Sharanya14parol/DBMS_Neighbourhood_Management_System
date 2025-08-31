@@ -1,6 +1,6 @@
 import React from 'react';
 import { useNavigate } from 'react-router-dom';
-
+import '../App.css';
 const HomePage = () => {
   const navigate = useNavigate();  // Hook for navigation
 
@@ -25,12 +25,12 @@ const HomePage = () => {
           <div className="nav-buttons">
             <button className="nav-button login" onClick={handleLoginClick}>Login</button>
             <button className="nav-button new_resident" onClick={handleResidentRegistrationClick}>New resident</button>
-            <button className="nav-button guidelines" onClick={handleCommunityGuidelinesClick}>
+            {/* <button className="nav-button guidelines" onClick={handleCommunityGuidelinesClick}>
               Community Guidelines
-            </button>
-            <button className="nav-button amenities" onClick={DisplayAmenitiesClick }>
+            </button> */}
+            {/* <button className="nav-button amenities" onClick={DisplayAmenitiesClick }>
               Amenities
-            </button>
+            </button> */}
           </div>
         </nav>
       </header>

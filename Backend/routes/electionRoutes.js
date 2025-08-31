@@ -1,5 +1,3 @@
-//electionRoutes.js
-// electionRoutes.js
 const express = require('express');
 const router = express.Router();
 const electionController = require('../controllers/electionController');

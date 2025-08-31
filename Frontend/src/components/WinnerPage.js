@@ -53,7 +53,7 @@ function WinnerPage() {
       </nav>
 
       <div style={{ textAlign: 'center', marginTop: '50px' }}>
-        <h2>Congratulations! Our New President is</h2>
+        <h2>Election Winner</h2>
 
         {error && <p style={{ color: 'red' }}>{error}</p>}
 

@@ -1,4 +1,4 @@
-import React from 'react'
+import React from "react";
 
 function MainHomePage() {
   return (
@@ -38,7 +38,7 @@ function MainHomePage() {
               </li>
               <li className="nav-item">
                 <a className="nav-link" href="/announcement-form">
-                   Add Announcements
+                  Add Announcements
                 </a>
               </li>
               <li className="nav-item">
@@ -57,16 +57,6 @@ function MainHomePage() {
                 </a>
               </li>
               <li className="nav-item">
-                <a className="nav-link" href="/contact-messages">
-                  Contact
-                </a>
-              </li>
-              <li className="nav-item">
-                <a className="nav-link" href="/guidelines">
-                  Community Guidelines
-                </a>
-              </li>
-              <li className="nav-item">
                 <a className="nav-link" href="/add-amenity">
                   Add Amenities
                 </a>
@@ -76,7 +66,7 @@ function MainHomePage() {
                   View Amenities
                 </a>
               </li>
-              <li className="nav-item">
+               <li className="nav-item">
                 <a className="nav-link" href="/candidate-registration">
                   Add Candidate
                 </a>
@@ -88,7 +78,17 @@ function MainHomePage() {
               </li>
               <li className="nav-item">
                 <a className="nav-link" href="/winner-page">
-                 Result
+                  Result
+                </a>
+              </li> 
+               <li className="nav-item">
+                <a className="nav-link" href="/contact-messages">
+                  Contact
+                </a>
+              </li>
+              <li className="nav-item">
+                <a className="nav-link" href="/guidelines">
+                  Community Guidelines
                 </a>
               </li>
             </ul>
@@ -100,14 +100,22 @@ function MainHomePage() {
       <main className="content">
         <div className="welcome-section">
           <img
-            src="https://www.worldwidelux.com/2.0/wp-content/uploads/2021/04/7.paris-2016-suite-royale-mandarin-01.jpg" height="700px" width="900px"
-
+            src="/skyline.jpeg"
+            style={{ width: "100%", height: "auto" }}
             alt="Skyline Heights"
           />
+
           <div className="text-content">
             <h2>Welcome to Skyline Heights</h2>
             <p>
-Discover modern living in our spacious, beautifully designed apartments. Each unit is thoughtfully crafted with contemporary finishes, offering open floor plans, large windows for natural light, and stunning city or garden views. Enjoy top-notch amenities, including a fully equipped gym, rooftop lounge, and 24/7 security. Located in the heart of the city, our apartments provide easy access to shopping, dining, and entertainment.            </p>
+              Discover modern living in our spacious, beautifully designed
+              apartments. Each unit is thoughtfully crafted with contemporary
+              finishes, offering open floor plans, large windows for natural
+              light, and stunning city or garden views. Enjoy top-notch
+              amenities, including a fully equipped gym, rooftop lounge, and
+              24/7 security. Located in the heart of the city, our apartments
+              provide easy access to shopping, dining, and entertainment.{" "}
+            </p>
           </div>
         </div>
 
@@ -116,7 +124,7 @@ Discover modern living in our spacious, beautifully designed apartments. Each un
         </div>
       </main>
     </>
-  )
+  );
 }
 
 export default MainHomePage;

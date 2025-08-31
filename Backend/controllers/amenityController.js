@@ -1,6 +1,4 @@
 const db = require("../config/db");
-
-// Add a new amenity
 const addAmenity = (req, res) => {
   const {
     amenityName,

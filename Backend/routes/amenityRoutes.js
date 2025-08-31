@@ -16,7 +16,7 @@ const storage = multer.diskStorage({
 const upload = multer({ storage });
 
 // Routes
-router.post("/api/amenities", upload.single("amenityImage"), addAmenity);
-router.get("/api/getamenities", getAllAmenities);
+router.post("/", upload.single("amenityImage"), addAmenity);
+router.get("/getamenities", getAllAmenities);
 
 module.exports = router;

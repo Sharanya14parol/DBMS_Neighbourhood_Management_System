@@ -57,7 +57,7 @@ function AnnouncementDisplay() {
                 </a>
               </li>
               <li className="nav-item">
-                <a className="nav-link" href="#">
+                <a className="nav-link" href="/eventdisplay">
                   View Events
                 </a>
               </li>
@@ -86,11 +86,11 @@ function AnnouncementDisplay() {
                   Amenities
                 </a>
               </li>
-              <li className="nav-item">
+              {/* <li className="nav-item">
                 <a className="nav-link" href="/vote-page">
                   Vote
                 </a>
-              </li>
+              </li> */}
             </ul>
           </div>
         </div>

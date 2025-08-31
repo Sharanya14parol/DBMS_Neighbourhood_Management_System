@@ -1,5 +1,3 @@
-//electionController.js
-
 const jwt = require('jsonwebtoken');
 const db = require("../config/db"); // Assuming your DB configuration is in config/db.js
 // Get all candidates
